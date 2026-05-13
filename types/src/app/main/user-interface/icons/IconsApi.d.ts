@@ -1,0 +1,170 @@
+export declare const addTagTypes: readonly ["icons_list"];
+declare const IconsApi: import("@reduxjs/toolkit/query").Api<import("@reduxjs/toolkit/query").BaseQueryFn<import("axios").AxiosRequestConfig<unknown>, unknown, import("axios").AxiosError<unknown, any>, {}, {}>, import("@reduxjs/toolkit/query").UpdateDefinitions<{}, "icons_list", never> & {
+    getIconsList: import("@reduxjs/toolkit/query").QueryDefinition<string, import("@reduxjs/toolkit/query").BaseQueryFn<import("axios").AxiosRequestConfig<unknown>, unknown, import("axios").AxiosError<unknown, any>, {}, {}>, "icons_list", GetIconsListApiResponse, "apiService", unknown>;
+}, "apiService", "icons_list", typeof import("@reduxjs/toolkit/query").coreModuleName | typeof import("@reduxjs/toolkit/dist/query/react").reactHooksModuleName>;
+export default IconsApi;
+export type GetIconsListApiResponse = string[];
+export type GetIconsListApiArg = string;
+export declare const useGetIconsListQuery: <R extends Record<string, any> = ({
+    error?: undefined;
+    data?: undefined;
+    isLoading: false;
+    requestId?: undefined;
+    status: import("@reduxjs/toolkit/query").QueryStatus.uninitialized;
+    fulfilledTimeStamp?: undefined;
+    originalArgs?: undefined;
+    endpointName?: string;
+    startedTimeStamp?: undefined;
+    currentData?: GetIconsListApiResponse;
+    isFetching: false;
+    isSuccess: false;
+    isError: false;
+    isUninitialized: true;
+} | {
+    error?: import("@reduxjs/toolkit").SerializedError | import("axios").AxiosError<unknown, any>;
+    requestId?: string;
+    status: import("@reduxjs/toolkit/query").QueryStatus;
+    fulfilledTimeStamp?: number;
+    originalArgs?: string;
+    endpointName?: string;
+    startedTimeStamp?: number;
+    currentData?: GetIconsListApiResponse;
+    isUninitialized: false;
+    isSuccess: false;
+    isError: false;
+    isLoading: true;
+    isFetching: boolean;
+    data: undefined;
+} | {
+    isLoading: false;
+    requestId?: string;
+    status: import("@reduxjs/toolkit/query").QueryStatus;
+    originalArgs?: string;
+    endpointName?: string;
+    startedTimeStamp?: number;
+    currentData?: GetIconsListApiResponse;
+    isUninitialized: false;
+    isError: false;
+    isSuccess: true;
+    isFetching: true;
+    error: undefined;
+    data: GetIconsListApiResponse;
+    fulfilledTimeStamp: number;
+} | {
+    isLoading: false;
+    requestId?: string;
+    status: import("@reduxjs/toolkit/query").QueryStatus;
+    originalArgs?: string;
+    endpointName?: string;
+    startedTimeStamp?: number;
+    isUninitialized: false;
+    isError: false;
+    isSuccess: true;
+    isFetching: false;
+    error: undefined;
+    data: GetIconsListApiResponse;
+    fulfilledTimeStamp: number;
+    currentData: GetIconsListApiResponse;
+} | {
+    data?: GetIconsListApiResponse;
+    isLoading: false;
+    requestId?: string;
+    status: import("@reduxjs/toolkit/query").QueryStatus;
+    fulfilledTimeStamp?: number;
+    originalArgs?: string;
+    endpointName?: string;
+    startedTimeStamp?: number;
+    currentData?: GetIconsListApiResponse;
+    isUninitialized: false;
+    isFetching: false;
+    isSuccess: false;
+    isError: true;
+    error: import("@reduxjs/toolkit").SerializedError | import("axios").AxiosError<unknown, any>;
+}) & {
+    status: import("@reduxjs/toolkit/query").QueryStatus;
+}>(arg: string | typeof import("@reduxjs/toolkit/query").skipToken, options?: import("@reduxjs/toolkit/query").SubscriptionOptions & {
+    skip?: boolean;
+    refetchOnMountOrArgChange?: number | boolean;
+} & {
+    skip?: boolean;
+    selectFromResult?: (state: ({
+        error?: undefined;
+        data?: undefined;
+        isLoading: false;
+        requestId?: undefined;
+        status: import("@reduxjs/toolkit/query").QueryStatus.uninitialized;
+        fulfilledTimeStamp?: undefined;
+        originalArgs?: undefined;
+        endpointName?: string;
+        startedTimeStamp?: undefined;
+        currentData?: GetIconsListApiResponse;
+        isFetching: false;
+        isSuccess: false;
+        isError: false;
+        isUninitialized: true;
+    } | {
+        error?: import("@reduxjs/toolkit").SerializedError | import("axios").AxiosError<unknown, any>;
+        requestId?: string;
+        status: import("@reduxjs/toolkit/query").QueryStatus;
+        fulfilledTimeStamp?: number;
+        originalArgs?: string;
+        endpointName?: string;
+        startedTimeStamp?: number;
+        currentData?: GetIconsListApiResponse;
+        isUninitialized: false;
+        isSuccess: false;
+        isError: false;
+        isLoading: true;
+        isFetching: boolean;
+        data: undefined;
+    } | {
+        isLoading: false;
+        requestId?: string;
+        status: import("@reduxjs/toolkit/query").QueryStatus;
+        originalArgs?: string;
+        endpointName?: string;
+        startedTimeStamp?: number;
+        currentData?: GetIconsListApiResponse;
+        isUninitialized: false;
+        isError: false;
+        isSuccess: true;
+        isFetching: true;
+        error: undefined;
+        data: GetIconsListApiResponse;
+        fulfilledTimeStamp: number;
+    } | {
+        isLoading: false;
+        requestId?: string;
+        status: import("@reduxjs/toolkit/query").QueryStatus;
+        originalArgs?: string;
+        endpointName?: string;
+        startedTimeStamp?: number;
+        isUninitialized: false;
+        isError: false;
+        isSuccess: true;
+        isFetching: false;
+        error: undefined;
+        data: GetIconsListApiResponse;
+        fulfilledTimeStamp: number;
+        currentData: GetIconsListApiResponse;
+    } | {
+        data?: GetIconsListApiResponse;
+        isLoading: false;
+        requestId?: string;
+        status: import("@reduxjs/toolkit/query").QueryStatus;
+        fulfilledTimeStamp?: number;
+        originalArgs?: string;
+        endpointName?: string;
+        startedTimeStamp?: number;
+        currentData?: GetIconsListApiResponse;
+        isUninitialized: false;
+        isFetching: false;
+        isSuccess: false;
+        isError: true;
+        error: import("@reduxjs/toolkit").SerializedError | import("axios").AxiosError<unknown, any>;
+    }) & {
+        status: import("@reduxjs/toolkit/query").QueryStatus;
+    }) => R;
+}) => [R][R extends any ? 0 : never] & {
+    refetch: () => import("@reduxjs/toolkit/query").QueryActionCreatorResult<import("@reduxjs/toolkit/query").QueryDefinition<string, import("@reduxjs/toolkit/query").BaseQueryFn<import("axios").AxiosRequestConfig<unknown>, unknown, import("axios").AxiosError<unknown, any>, {}, {}>, "icons_list", GetIconsListApiResponse, "apiService", unknown>>;
+};

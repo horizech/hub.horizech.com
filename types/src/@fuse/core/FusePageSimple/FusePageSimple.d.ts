@@ -1,0 +1,52 @@
+import { ReactNode } from "react";
+import { Theme } from "@mui/system";
+declare const _default: import("react").NamedExoticComponent<((((import("@mui/system").SystemCssProperties<Theme> & {
+    className?: string;
+    leftSidebarContent?: ReactNode;
+    leftSidebarVariant?: "temporary" | "permanent" | "persistent";
+    rightSidebarContent?: ReactNode;
+    rightSidebarVariant?: "temporary" | "permanent" | "persistent";
+    header?: ReactNode;
+    content?: ReactNode;
+    scroll?: "content" | "normal" | "page";
+    leftSidebarOpen?: boolean;
+    rightSidebarOpen?: boolean;
+    leftSidebarWidth?: number;
+    rightSidebarWidth?: number;
+    rightSidebarOnClose?: () => void;
+    leftSidebarOnClose?: () => void;
+}) | (import("@mui/system").CSSPseudoSelectorProps<Theme> & {
+    className?: string;
+    leftSidebarContent?: ReactNode;
+    leftSidebarVariant?: "temporary" | "permanent" | "persistent";
+    rightSidebarContent?: ReactNode;
+    rightSidebarVariant?: "temporary" | "permanent" | "persistent";
+    header?: ReactNode;
+    content?: ReactNode;
+    scroll?: "content" | "normal" | "page";
+    leftSidebarOpen?: boolean;
+    rightSidebarOpen?: boolean;
+    leftSidebarWidth?: number;
+    rightSidebarWidth?: number;
+    rightSidebarOnClose?: () => void;
+    leftSidebarOnClose?: () => void;
+}) | Omit<import("@mui/system").CSSSelectorObjectOrCssVariables<Theme> & {
+    className?: string;
+    leftSidebarContent?: ReactNode;
+    leftSidebarVariant?: "temporary" | "permanent" | "persistent";
+    rightSidebarContent?: ReactNode;
+    rightSidebarVariant?: "temporary" | "permanent" | "persistent";
+    header?: ReactNode;
+    content?: ReactNode;
+    scroll?: "content" | "normal" | "page";
+    leftSidebarOpen?: boolean;
+    rightSidebarOpen?: boolean;
+    leftSidebarWidth?: number;
+    rightSidebarWidth?: number;
+    rightSidebarOnClose?: () => void;
+    leftSidebarOnClose?: () => void;
+}, "ref">) & import("react").RefAttributes<{
+    toggleLeftSidebar: (T: boolean) => void;
+    toggleRightSidebar: (T: boolean) => void;
+}>) & import("@mui/system").MUIStyledCommonProps<import("@mui/material/styles").Theme>) & {}>;
+export default _default;

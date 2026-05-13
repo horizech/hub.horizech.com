@@ -1,0 +1,1 @@
+export default function ChooseAndInstallPluginsView({ selectedProviders, setSelectedPlugins, selectedPlugins, mode, setArePluginsDownloaded, componentsInfo, setArePluginSelectionsValid, }: any): import("react/jsx-runtime").JSX.Element;
